@@ -1,0 +1,80 @@
+body{
+    display:flex;
+    height:100vh;
+    margin:0;
+    padding:0;
+    
+    font-family: Arial, Helvetica, sans-serif;
+  
+
+}
+.slidebar{
+    display:flex;
+    flex-direction: column;
+    width:200px;
+    
+    background-color: black;   
+   
+
+
+    
+
+}
+.mylogo{
+    width:100%;
+    
+    padding:5px 5px;
+    color:white;
+    font-size:20px;
+    text-align:center;
+    font-weight: bold;
+
+}
+.slidebar-menu{
+    
+    display:flex;
+    flex-direction: column;
+    color:white;
+  
+    gap:20px;
+    align-items:center;
+    
+}
+.menu-item{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    font-size:18px;
+}
+a:hover{
+    color:grey;
+    text-decoration:underline;
+
+}
+a:focus{
+    color:orange;
+}
+@media only screen and (max-width:768px){
+    body{
+        flex-direction:column;
+        height:auto;
+    }
+    .slidebar{
+        flex-direction:row;
+        height:auto;
+        align-items:center;
+        padding:10px 0px;
+        justify-content: space-between;
+    }
+    .slidebar-menu{
+        margin-left:0px;
+        padding:10px 0px;
+        gap:10px;
+        flex-direction: column;
+    }
+}
+.content{
+    flex-grow:1;
+    padding:20px;
+    gap:10em;
+}

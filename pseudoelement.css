@@ -1,0 +1,41 @@
+.note{
+    position:relative;
+    background-color: grey;
+    border:1px solid black;
+    padding:2px 1px;
+}
+.note::before{
+    content:"Adarsh";
+    position:absolute;
+    top:-10px;
+    left:10px;
+    text-align: center;
+    background-color: red;
+    color:white;
+    border:1px solid black;
+    padding:1px 1px;
+}
+.ribbon{
+    position:relative;
+    background-color: orange;
+    border:1px solid black;
+    padding:5px 10px;
+    width:150px;
+    text-align:center;
+    font-weight:bold;
+    font-size:18px;
+    margin:20px;
+}
+.ribbon::before{
+    content:"SALE";
+    position:absolute;
+    top:-10px;
+    right:-10px;
+    background-color: red;
+    color:white;
+    border:1px solid black;
+    padding:2px 5px;
+    font-size:14px;
+    font-weight: bold;
+    transform:rotate(-45deg);
+}

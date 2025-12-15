@@ -1,0 +1,25 @@
+#image1{
+    position:static;
+    width:300px;
+    height:300px;
+    
+}
+#image2{
+    position:;
+   width:300px;
+    height:300px;
+    top:-300px;
+    left:310px;
+  
+
+   
+}
+#image3{
+    position:relative;
+    width:300px;
+    height:300px;
+    top:-600px;
+    left:620px;
+
+  
+}
